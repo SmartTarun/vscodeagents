@@ -1,0 +1,78 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Team Panchayat: New Project",
+      "type": "shell",
+      "command": "node session/session-manager.js new",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "echo": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Team Panchayat: List Projects",
+      "type": "shell",
+      "command": "node session/session-manager.js list",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Team Panchayat: Status",
+      "type": "shell",
+      "command": "node session/session-manager.js status",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Team Panchayat: Switch Project",
+      "type": "shell",
+      "command": "node session/session-manager.js switch",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "echo": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Team Panchayat: Install Extensions",
+      "type": "shell",
+      "command": "node scripts/install-extensions.js",
+      "group": "none",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Team Panchayat: Build All Extensions",
+      "type": "shell",
+      "command": "npm run build:all",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": ["$tsc"]
+    }
+  ]
+}

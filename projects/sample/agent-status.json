@@ -1,0 +1,12 @@
+{
+  "sprint": "01",
+  "agents": {
+    "arjun":   { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" },
+    "vikram":  { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" },
+    "rasool":  { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" },
+    "kavya":   { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" },
+    "kiran":   { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" },
+    "rohan":   { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" },
+    "keerthi": { "status": "queue", "progress": 0, "task": "Awaiting requirement analysis", "blocker": "", "updated": "2026-04-08T00:00:00.000Z" }
+  }
+}

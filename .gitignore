@@ -1,0 +1,15 @@
+node_modules/
+out/
+*.vsix
+!extensions/adlc-kit/*.vsix
+!extensions/agents/*.vsix
+.env
+*.pem
+*.key
+session/current-session.json
+session/archives/
+projects/*/agent-logs/
+projects/*/agent-memory/
+active-project.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+{
+  "name": "team-panchayat-vscode",
+  "version": "1.0.0",
+  "description": "Team Panchayat — 7-agent AI development team for VS Code",
+  "author": "Tarun Vangari <tarun.vangari@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "install:extensions": "node scripts/install-extensions.js",
+    "build:adlc-kit": "cd extensions/adlc-kit && npm install && npm run compile && npm run package",
+    "build:agents": "cd extensions/agents && npm install && npm run compile && npm run package",
+    "build:all": "npm run build:adlc-kit && npm run build:agents",
+    "session": "node session/session-manager.js",
+    "new": "node session/session-manager.js new",
+    "list": "node session/session-manager.js list",
+    "status": "node session/session-manager.js status",
+    "switch": "node session/session-manager.js switch",
+    "start": "npm run setup"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

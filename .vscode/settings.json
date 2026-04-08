@@ -1,0 +1,10 @@
+{
+  "adlc.kitPath": "${workspaceFolder}",
+  "adlc.copilotModel": "gpt-4o",
+  "adlc.serverPort": 3000,
+  "files.exclude": {
+    "node_modules": true,
+    "out": true
+  },
+  "editor.formatOnSave": true
+}

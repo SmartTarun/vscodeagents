@@ -1,0 +1,30 @@
+{
+  "requirementId": "REQ-SAMPLE-001",
+  "postedBy": "Tarun Vangari",
+  "postedAt": "2026-04-08T00:00:00.000Z",
+  "title": "Sample Project — Replace with Your Project",
+  "description": "This is a sample placeholder project. Create a real project with: @Arjun /new in Copilot Chat, or run: npm run new",
+  "businessGoal": "",
+  "targetUsers": "",
+  "type": "new_project",
+  "priority": "high",
+  "sprint": "01",
+  "status": "pending_analysis",
+  "discoveryComplete": false,
+  "approvedByTarun": false,
+  "dbConfig": {
+    "primary": "postgresql",
+    "analytics": "none",
+    "existing": false,
+    "provisionNew": true
+  },
+  "agentInputs": {
+    "arjun":   { "received": false, "summary": "", "questions": [], "estimate": "" },
+    "vikram":  { "received": false, "summary": "", "questions": [], "estimate": "" },
+    "rasool":  { "received": false, "summary": "", "questions": [], "estimate": "" },
+    "kavya":   { "received": false, "summary": "", "questions": [], "estimate": "" },
+    "kiran":   { "received": false, "summary": "", "questions": [], "estimate": "" },
+    "rohan":   { "received": false, "summary": "", "questions": [], "estimate": "" },
+    "keerthi": { "received": false, "summary": "", "questions": [], "estimate": "" }
+  }
+}
